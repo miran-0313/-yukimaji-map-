@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:40",
+ "updated": "2026-12-10 10:44",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -68,6 +68,14 @@
    "quality": null,
    "courses_total": 4,
    "matched": "七戸町営スキー場"
+  },
+  "八甲田国際スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "八甲田スキー場"
   },
   "網張温泉スキー場": {
    "status": "オープン前",
@@ -172,6 +180,14 @@
    "quality": null,
    "courses_total": 12,
    "matched": "会津高原南郷スキー場"
+  },
+  "猪苗代スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 18,
+   "matched": "絶景・猪苗代スキー場"
   },
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
@@ -308,6 +324,14 @@
    "quality": null,
    "courses_total": 8,
    "matched": "木曽福島スキー場"
+  },
+  "車山高原スカイパークスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 8,
+   "matched": "車山高原SKYPARKスキー場"
   },
   "さかえ倶楽部スキー場": {
    "status": "オープン前",
@@ -797,6 +821,14 @@
    "courses_total": 7,
    "matched": "恐羅漢スノーパーク"
   },
+  "芸北高原 大佐スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "大佐スキー場"
+  },
   "女鹿平温泉 めがひらスキー場": {
    "status": "オープン前",
    "snow": null,
@@ -845,6 +877,14 @@
    "courses_total": 2,
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
+  "スノークルーズオーンズ": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 8,
+   "matched": "SNOW CRUISE ONZE"
+  },
   "グリーンピア大沼スキー場": {
    "status": "オープン前",
    "snow": null,
@@ -877,6 +917,14 @@
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
   },
+  "御嶽スキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "信州開田高原マイアスキー場"
+  },
   "スノーリゾート ロマンスの神様": {
    "status": "オープン前",
    "snow": 0,
@@ -892,6 +940,14 @@
    "quality": null,
    "courses_total": 6,
    "matched": "高峰マウンテンパーク（旧アサマ2000パーク）"
+  },
+  "ぶどうスノーリゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "ぶどうスノーリゾート(旧 村上市ぶどうスキー場)"
   },
   "Ohana Resort": {
    "status": "オープン前",
