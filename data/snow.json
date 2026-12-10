@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:44",
+ "updated": "2026-12-10 10:47",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -46,7 +46,7 @@
    "matched": "富良野スキー場"
   },
   "星野リゾート トマム スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -206,7 +206,7 @@
    "matched": "裏磐梯スキー場"
   },
   "沼尻スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -382,7 +382,7 @@
    "matched": "シャトレーゼスキーバレー野辺山"
   },
   "白樺高原国際スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -398,7 +398,7 @@
    "matched": "しらかば2in1スキー場"
   },
   "信州松本野麦峠スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -414,7 +414,7 @@
    "matched": "白馬コルチナスキー場"
   },
   "白馬乗鞍温泉スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -582,7 +582,7 @@
    "matched": "松之山温泉スキー場"
   },
   "ムイカスノーリゾート": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -766,7 +766,7 @@
    "matched": "神鍋高原 万場スキー場"
   },
   "若杉高原おおやスキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -790,7 +790,7 @@
    "matched": "おじろスキー場"
   },
   "ばんしゅう戸倉スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -854,7 +854,7 @@
    "matched": "りんご今日話国スキー場"
   },
   "石鎚スキー場": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -868,6 +868,14 @@
    "quality": null,
    "courses_total": 5,
    "matched": "久万スキーランド"
+  },
+  "くじゅうスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "九重スキー場"
   },
   "国設阿寒湖畔スキー場【UTARA】": {
    "status": null,
@@ -958,7 +966,7 @@
    "matched": "Ohana Resort（旧名称 国境スノーパーク）"
   },
   "峰山高原リゾート ホワイトピーク": {
-   "status": "シーズン終了",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
