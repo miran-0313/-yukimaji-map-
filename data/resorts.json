@@ -35,7 +35,11 @@
   "pref": "北海道",
   "lat": 43.14,
   "lng": 141.07,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "オーンズ",
+   "ONZE"
+  ]
  },
  {
   "name": "日高国際スキー場",
@@ -87,7 +91,11 @@
   "pref": "青森県",
   "lat": 40.65,
   "lng": 140.85,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "八甲田スキー場",
+   "八甲田"
+  ]
  },
  {
   "name": "網張温泉スキー場",
@@ -122,7 +130,11 @@
   "pref": "岩手県",
   "lat": 39.37,
   "lng": 140.93,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "鉛温泉スキー場",
+   "鉛温泉"
+  ]
  },
  {
   "name": "泉ヶ岳スキー場",
@@ -199,7 +211,11 @@
   "pref": "福島県",
   "lat": 37.59,
   "lng": 140.07,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "絶景猪苗代",
+   "猪苗代"
+  ]
  },
  {
   "name": "北日光・高畑スキー場",
@@ -227,7 +243,10 @@
   "pref": "福島県",
   "lat": 37.35,
   "lng": 139.31,
-  "yukimaji": "P"
+  "yukimaji": "P",
+  "aliases": [
+   "只見"
+  ]
  },
  {
   "name": "沼尻スキー場",
@@ -241,7 +260,11 @@
   "pref": "福島県",
   "lat": 37.45,
   "lng": 139.51,
-  "yukimaji": "W"
+  "yukimaji": "W",
+  "aliases": [
+   "かねやま",
+   "フェアリーランドかねやま"
+  ]
  },
  {
   "name": "星野リゾート ネコマ マウンテン",
@@ -349,7 +372,11 @@
   "lat": 35.86,
   "lng": 137.53,
   "yukimaji": "A",
-  "focus": true
+  "focus": true,
+  "aliases": [
+   "御岳スキー場",
+   "開田高原"
+  ]
  },
  {
   "name": "軽井沢プリンスホテルスキー場",
@@ -373,7 +400,11 @@
   "lat": 36.09,
   "lng": 138.19,
   "yukimaji": "A",
-  "focus": true
+  "focus": true,
+  "aliases": [
+   "車山高原SKYPARK",
+   "車山"
+  ]
  },
  {
   "name": "さかえ倶楽部スキー場",
@@ -389,7 +420,11 @@
   "lat": 36.86,
   "lng": 138.37,
   "yukimaji": "A",
-  "focus": true
+  "focus": true,
+  "aliases": [
+   "きじま",
+   "KIJIMA"
+  ]
  },
  {
   "name": "爺ガ岳スキー場",
@@ -649,7 +684,11 @@
   "lat": 38.32,
   "lng": 139.55,
   "yukimaji": "A",
-  "focus": true
+  "focus": true,
+  "aliases": [
+   "ぶどうスキー場",
+   "蒲萄"
+  ]
  },
  {
   "name": "舞子スノーリゾート",
@@ -696,7 +735,11 @@
   "pref": "富山県",
   "lat": 36.58,
   "lng": 137.4,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "粟巣野",
+   "あわすの"
+  ]
  },
  {
   "name": "宇奈月温泉スキー場",
@@ -761,7 +804,10 @@
   "lat": 35.84,
   "lng": 136.82,
   "yukimaji": "U",
-  "focus": true
+  "focus": true,
+  "aliases": [
+   "ヴァカンス村"
+  ]
  },
  {
   "name": "スノーウェーブパーク白鳥高原",
@@ -938,14 +984,22 @@
   "pref": "広島県",
   "lat": 34.74,
   "lng": 132.25,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "大佐スキー場",
+   "芸北大佐"
+  ]
  },
  {
   "name": "ひろしま県民の森",
   "pref": "広島県",
   "lat": 35.04,
   "lng": 133.08,
-  "yukimaji": "A"
+  "yukimaji": "A",
+  "aliases": [
+   "県民の森スキー場",
+   "県民の森"
+  ]
  },
  {
   "name": "女鹿平温泉 めがひらスキー場",
@@ -990,13 +1044,21 @@
   "pref": "愛媛県",
   "lat": 33.58,
   "lng": 132.85,
-  "yukimaji": "W"
+  "yukimaji": "W",
+  "aliases": [
+   "ソルファ",
+   "オダスキー"
+  ]
  },
  {
   "name": "くじゅうスキー場",
   "pref": "大分県",
   "lat": 33.1,
   "lng": 131.25,
-  "yukimaji": "W"
+  "yukimaji": "W",
+  "aliases": [
+   "九重森林公園",
+   "くじゅう"
+  ]
  }
 ]
