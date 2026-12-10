@@ -158,9 +158,13 @@ def match(resorts: list[dict], rows: list[dict]) -> tuple[dict, list[str]]:
             hits[r["name"]] = close[0]
             claimed.add(close[0])
 
+    # 12〜2月の「シーズン終了」は取得元が昨季の情報のまま。状況不明として扱う
+    stale = datetime.now(JST).month in (10, 11, 12, 1, 2)
     found = {}
     for name, k in hits.items():
-        row = keyed[k]
+        row = dict(keyed[k])
+        if stale and row["status"] == "シーズン終了":
+            row["status"] = None
         found[name] = {kk: v for kk, v in row.items() if kk != "name"} | {"matched": row["name"]}
     missing = [f'{r["pref"]}\t{r["name"]}' for r in resorts if r["name"] not in hits]
     return found, missing
