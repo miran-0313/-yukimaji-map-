@@ -1,5 +1,921 @@
 {
- "updated": null,
- "source": null,
- "resorts": {}
+ "updated": "2026-12-10 10:40",
+ "source": [
+  "https://surfsnow.jp/open/",
+  "https://surfsnow.jp/close/"
+ ],
+ "resorts": {
+  "今金町ピリカスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "今金町ピリカスキー場"
+  },
+  "オロフレスキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "オロフレスキー場"
+  },
+  "札幌藻岩山スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "札幌藻岩山スキー場"
+  },
+  "日高国際スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "日高国際スキー場"
+  },
+  "富良野スキー場": {
+   "status": "一部滑走可",
+   "snow": 75,
+   "snow_diff": 0,
+   "quality": "アイスバーン",
+   "courses_total": 28,
+   "matched": "富良野スキー場"
+  },
+  "星野リゾート トマム スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 29,
+   "matched": "星野リゾート トマム スキー場"
+  },
+  "マウントレースイスキー場": {
+   "status": "一部滑走可",
+   "snow": 35,
+   "snow_diff": 0,
+   "quality": "湿雪",
+   "courses_total": 18,
+   "matched": "マウントレースイスキー場"
+  },
+  "七戸町営スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "七戸町営スキー場"
+  },
+  "網張温泉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "網張温泉スキー場"
+  },
+  "奥中山高原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 11,
+   "matched": "奥中山高原スキー場"
+  },
+  "夏油高原スキー場": {
+   "status": "一時運休",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 24,
+   "matched": "夏油高原スキー場"
+  },
+  "雫石スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 20,
+   "matched": "雫石スキー場"
+  },
+  "泉ヶ岳スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 3,
+   "matched": "泉ヶ岳スキー場"
+  },
+  "みやぎ蔵王七ヶ宿スキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "みやぎ蔵王七ヶ宿スキー場"
+  },
+  "阿仁スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "阿仁スキー場"
+  },
+  "櫛引たらのきだいスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "櫛引たらのきだいスキー場"
+  },
+  "グリーンバレー神室・神室スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "グリーンバレー神室・神室スキー場"
+  },
+  "羽黒山スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "羽黒山スキー場"
+  },
+  "湯殿山スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "湯殿山スキー場"
+  },
+  "会津高原だいくらスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "会津高原だいくらスキー場"
+  },
+  "会津高原南郷スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "会津高原南郷スキー場"
+  },
+  "グランデコスノーリゾート": {
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 0,
+   "quality": "湿雪",
+   "courses_total": 0,
+   "matched": "グランデコスノーリゾート"
+  },
+  "裏磐梯スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "裏磐梯スキー場"
+  },
+  "沼尻スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "沼尻スキー場"
+  },
+  "リステルスキーファンタジア": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "リステルスキーファンタジア"
+  },
+  "日光湯元温泉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "日光湯元温泉スキー場"
+  },
+  "ハンターマウンテン塩原": {
+   "status": "閉鎖中",
+   "snow": 0,
+   "snow_diff": 0,
+   "quality": null,
+   "courses_total": 11,
+   "matched": "ハンターマウンテン塩原"
+  },
+  "草津温泉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "草津温泉スキー場"
+  },
+  "たんばらスキーパーク": {
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 0,
+   "quality": "シャバ雪",
+   "courses_total": 8,
+   "matched": "たんばらスキーパーク"
+  },
+  "ノルンみなかみスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "ノルンみなかみスキー場"
+  },
+  "パルコール嬬恋リゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 24,
+   "matched": "パルコール嬬恋リゾート"
+  },
+  "Mt.T by 星野リゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 8,
+   "matched": "Mt.T by 星野リゾート"
+  },
+  "水上高原 奥利根温泉 藤原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "水上高原・奥利根温泉 藤原スキー場"
+  },
+  "カムイみさかスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "カムイみさかスキー場"
+  },
+  "ふじてんスノーリゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "ふじてんスノーリゾート"
+  },
+  "池の平スノーパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 2,
+   "matched": "池の平スノーパーク"
+  },
+  "軽井沢プリンスホテルスキー場": {
+   "status": "一部滑走可",
+   "snow": 50,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 14,
+   "matched": "軽井沢プリンスホテルスキー場"
+  },
+  "木曽福島スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 8,
+   "matched": "木曽福島スキー場"
+  },
+  "さかえ倶楽部スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 9,
+   "matched": "さかえ倶楽部スキー場"
+  },
+  "爺ガ岳スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "爺ガ岳スキー場"
+  },
+  "志賀高原マウンテンリゾート": {
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 20,
+   "matched": "志賀高原 焼額山スキー場"
+  },
+  "治部坂高原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "治部坂高原スキー場"
+  },
+  "シャトレーゼスキーバレー小海": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 9,
+   "matched": "シャトレーゼスキーバレー小海"
+  },
+  "シャトレーゼスキーバレー野辺山": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "シャトレーゼスキーバレー野辺山"
+  },
+  "白樺高原国際スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "白樺高原国際スキー場"
+  },
+  "しらかば2in1スキー場": {
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 9,
+   "matched": "しらかば2in1スキー場"
+  },
+  "信州松本野麦峠スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "信州松本 野麦峠スキー場"
+  },
+  "白馬コルチナスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 16,
+   "matched": "白馬コルチナスキー場"
+  },
+  "白馬乗鞍温泉スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "白馬乗鞍温泉スキー場"
+  },
+  "ブランシュたかやまスキーリゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "ブランシュたかやまスキーリゾート"
+  },
+  "ヘブンスそのはら Snow World": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "ヘブンスそのはら SNOW WORLD"
+  },
+  "八千穂高原スキー場": {
+   "status": "一時運休",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 8,
+   "matched": "八千穂高原スキー場"
+  },
+  "池の平温泉アルペンブリックスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 16,
+   "matched": "池の平温泉アルペンブリックスキー場"
+  },
+  "糸魚川シーサイドバレースキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "糸魚川シーサイドバレースキー場"
+  },
+  "奥只見丸山スキー場": {
+   "status": "閉鎖中",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "奥只見丸山スキー場"
+  },
+  "かぐらスキー場": {
+   "status": "閉鎖中",
+   "snow": 0,
+   "snow_diff": 0,
+   "quality": null,
+   "courses_total": 32,
+   "matched": "かぐらスキー場"
+  },
+  "休暇村妙高ルンルンスキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 1,
+   "matched": "休暇村妙高 ルンルンスキー場"
+  },
+  "キューピットバレイ": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "キューピットバレイ"
+  },
+  "小出スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "小出スキー場"
+  },
+  "シャトー塩沢スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "シャトー塩沢"
+  },
+  "シャルマン火打スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 18,
+   "matched": "シャルマン火打スキー場"
+  },
+  "須原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "須原スキー場"
+  },
+  "胎内スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 13,
+   "matched": "胎内スキー場"
+  },
+  "苗場スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 24,
+   "matched": "苗場スキー場"
+  },
+  "ニノックススノーパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 2,
+   "matched": "ニノックススノーパーク"
+  },
+  "ニュー・グリーンピア津南スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "ニュー・グリーンピア津南スキー場"
+  },
+  "八海山麓スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "八海山麓スキー場"
+  },
+  "舞子スノーリゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 26,
+   "matched": "舞子スノーリゾート"
+  },
+  "松之山温泉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "松之山温泉スキー場"
+  },
+  "ムイカスノーリゾート": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "ムイカスノーリゾート"
+  },
+  "六日町八海山スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 11,
+   "matched": "六日町八海山スキー場"
+  },
+  "湯沢中里スノーリゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 16,
+   "matched": "湯沢中里スノーリゾート"
+  },
+  "宇奈月温泉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 1,
+   "matched": "宇奈月温泉スキー場"
+  },
+  "たいらスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "たいらスキー場"
+  },
+  "タカンボースキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "タカンボースキー場"
+  },
+  "立山山麓スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "立山山麓スキー場"
+  },
+  "七尾コロサスキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "七尾コロサスキー場"
+  },
+  "福井和泉スキー場": {
+   "status": "オープン前",
+   "snow": 0,
+   "snow_diff": 0,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "福井和泉スキー場"
+  },
+  "スノーパーク イエティ": {
+   "status": "一部滑走可",
+   "snow": 40,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 5,
+   "matched": "スノーパーク イエティ"
+  },
+  "ウイングヒルズ白鳥リゾート": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 9,
+   "matched": "ウイングヒルズ白鳥リゾート"
+  },
+  "スノーウェーブパーク白鳥高原": {
+   "status": "一時運休",
+   "snow": 50,
+   "snow_diff": 0,
+   "quality": "湿雪",
+   "courses_total": 11,
+   "matched": "スノーウェーブパーク白鳥高原"
+  },
+  "ダイナランド": {
+   "status": "一部滑走可",
+   "snow": 60,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 20,
+   "matched": "ダイナランド"
+  },
+  "高鷲スノーパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 12,
+   "matched": "高鷲スノーパーク"
+  },
+  "乗鞍高原 飛騨高山スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "飛騨高山スキー場"
+  },
+  "ひだ流葉スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 13,
+   "matched": "ひだ流葉スキー場"
+  },
+  "飛騨ほおのき平スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 15,
+   "matched": "飛騨ほおのき平スキー場"
+  },
+  "ひるがの高原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "ひるがの高原スキー場"
+  },
+  "ホワイトピアたかす": {
+   "status": "一部滑走可",
+   "snow": 80,
+   "snow_diff": 0,
+   "quality": "人工雪",
+   "courses_total": 13,
+   "matched": "ホワイトピアたかす"
+  },
+  "鷲ヶ岳スキー場": {
+   "status": "一部滑走可",
+   "snow": 50,
+   "snow_diff": -10,
+   "quality": "シャバ雪",
+   "courses_total": 13,
+   "matched": "鷲ヶ岳スキー場"
+  },
+  "氷ノ山国際スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "氷ノ山国際スキー場"
+  },
+  "アップかんなべスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "アップかんなべ"
+  },
+  "神鍋高原 万場スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "神鍋高原 万場スキー場"
+  },
+  "若杉高原おおやスキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "若杉高原おおやスキー場"
+  },
+  "ちくさ高原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 3,
+   "matched": "ちくさ高原スキー場"
+  },
+  "おじろスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "おじろスキー場"
+  },
+  "ばんしゅう戸倉スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "ばんしゅう戸倉スキー場"
+  },
+  "琴引フォレストパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "琴引フォレストパーク"
+  },
+  "恩原高原スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "恩原高原スキー場"
+  },
+  "恐羅漢スノーパーク": {
+   "status": "一時運休",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "恐羅漢スノーパーク"
+  },
+  "女鹿平温泉 めがひらスキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 7,
+   "matched": "めがひらスキー場"
+  },
+  "ユートピアサイオト": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "ユートピアサイオト"
+  },
+  "りんご今日話国スキー場": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 30,
+   "matched": "りんご今日話国スキー場"
+  },
+  "石鎚スキー場": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 3,
+   "matched": "石鎚スキー場"
+  },
+  "久万スキーランド": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 5,
+   "matched": "久万スキーランド"
+  },
+  "国設阿寒湖畔スキー場【UTARA】": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 2,
+   "matched": "国設阿寒湖畔スキー場【ウタラ】"
+  },
+  "グリーンピア大沼スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "リブマックスリゾート函館 グリー ンピア大沼スキーパーク"
+  },
+  "Asahi自然観スノーパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 2,
+   "matched": "Asahi自然観 SNOW PARK"
+  },
+  "北日光・高畑スキー場": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "北日光・高畑スキー場（旧 会津高原高畑スキー場）"
+  },
+  "星野リゾート ネコマ マウンテン": {
+   "status": "一部滑走可",
+   "snow": 35,
+   "snow_diff": 0,
+   "quality": "湿雪",
+   "courses_total": 33,
+   "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
+  },
+  "スノーリゾート ロマンスの神様": {
+   "status": "オープン前",
+   "snow": 0,
+   "snow_diff": 0,
+   "quality": null,
+   "courses_total": 10,
+   "matched": "スノーリゾート ロマンスの神様（旧 木島平スキー場）"
+  },
+  "高峰マウンテンパーク": {
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 6,
+   "matched": "高峰マウンテンパーク（旧アサマ2000パーク）"
+  },
+  "Ohana Resort": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 4,
+   "matched": "Ohana Resort（旧名称 国境スノーパーク）"
+  },
+  "峰山高原リゾート ホワイトピーク": {
+   "status": "シーズン終了",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 3,
+   "matched": "峰山高原リゾート"
+  },
+  "大山ますみず高原スノーパーク": {
+   "status": "オープン前",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
+   "courses_total": 3,
+   "matched": "大山ますみず高原スキー場 〜SNOW PARK〜"
+  }
+ }
 }
