@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:47",
+ "updated": "2026-12-11 02:57",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -246,10 +246,10 @@
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
-   "status": "一部滑走可",
-   "snow": 30,
+   "status": "一時運休",
+   "snow": 0,
    "snow_diff": 0,
-   "quality": "シャバ雪",
+   "quality": null,
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
   },
@@ -470,9 +470,9 @@
    "matched": "奥只見丸山スキー場"
   },
   "かぐらスキー場": {
-   "status": "閉鎖中",
-   "snow": 0,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 32,
    "matched": "かぐらスキー場"
@@ -486,7 +486,7 @@
    "matched": "休暇村妙高 ルンルンスキー場"
   },
   "キューピットバレイ": {
-   "status": "オープン前",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -510,7 +510,7 @@
    "matched": "シャトー塩沢"
   },
   "シャルマン火打スキー場": {
-   "status": "オープン前",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -736,7 +736,7 @@
   "鷲ヶ岳スキー場": {
    "status": "一部滑走可",
    "snow": 50,
-   "snow_diff": -10,
+   "snow_diff": 0,
    "quality": "シャバ雪",
    "courses_total": 13,
    "matched": "鷲ヶ岳スキー場"
