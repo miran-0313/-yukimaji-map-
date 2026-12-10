@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d2a3f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="雪マジMAP">
+<title>雪マジMAP 26-27</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef4f8,#08141e);--ink:light-dark(#0d2a3f,#e8f1f7);--mut:light-dark(#5a7286,#8fa8ba);--card:light-dark(#fff,#102433);--line:light-dark(#d5e2eb,#1f3a4e);--acc:#ff6a13;--A:#1c6fd1;--W:#ff8a00;--L:#d63384;--U:#8a99a6;--ok:#1c6fd1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ttl{font-family:"Dela Gothic One",sans-serif;font-weight:400}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,12px)}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:calc(10px + env(safe-area-inset-top)) 0 10px}
+header h1{margin:0;font-size:24px;line-height:1.05}
+header h1 b{color:var(--acc);font-weight:400}
+.seg{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.seg button{min-height:40px;padding:0 12px;border:0;background:none;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.gps{font-size:13px;color:var(--mut);width:100%;text-align:right;min-height:1em}
+#map{height:min(62vh,680px);min-height:360px;border-radius:18px;border:1px solid var(--line);z-index:0}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;padding:8px 2px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0 6px}
+.chip{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{flex:1 1 180px;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 10px;font-size:16px}
+.sum{font-size:14px;color:var(--mut);padding:2px 0 8px}
+.list{list-style:none;margin:0;padding:0 0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:8px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;width:100%;text-align:left}
+.row .nm{font-weight:700;line-height:1.3}
+.row .sub{font-size:13px;color:var(--mut)}
+.row .tm{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .tm b{font-size:18px}.row .tm small{display:block;font-size:13px;color:var(--mut)}
+.bdg{display:inline-block;font-size:12px;padding:1px 7px;border-radius:6px;color:#fff;margin-right:4px;white-space:nowrap}
+.st{display:inline-block;font-size:12px;padding:0 6px;border-radius:6px;border:1px solid currentColor;margin-right:4px;white-space:nowrap}
+.fv{color:var(--acc)}
+.foot{font-size:13px;color:var(--mut);padding:8px 0 120px;border-top:1px solid var(--line)}
+.set{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.set label{display:flex;flex-direction:column;font-size:13px;gap:2px}
+.set input,.set select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px;font-size:16px}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:82vh;overflow:auto;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;z-index:1000;padding:8px max(4vw,16px) calc(24px + env(safe-area-inset-bottom))}
+.sheet.open{transform:none}
+.sheet .in{max-width:720px;margin:0 auto}
+.grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 10px}
+.sh-h{display:flex;gap:8px;align-items:flex-start}
+.sh-h h2{margin:0;font-size:26px;line-height:1.15;flex:1}
+.ib{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:20px;flex:none}
+.use{margin:12px 0;padding:12px 14px;border-radius:14px;background:var(--bg)}
+.use .big{font-size:19px;font-weight:700}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.kp div{background:var(--bg);border-radius:14px;padding:10px 12px}
+.kp b{display:block;font-size:clamp(18px,5vw,24px);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kp span{font-size:12px;color:var(--mut)}
+.lk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.lk a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;padding:6px}
+.lk a.sec{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.memo input,.memo textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px;font-size:16px}
+.memo label{font-size:13px;color:var(--mut);display:block;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.note{font-size:12px;color:var(--mut)}
+.leaflet-container{font:inherit;background:var(--bg)}
+@media (prefers-color-scheme:dark){.leaflet-tile-pane{filter:brightness(.7) invert(1) hue-rotate(180deg) saturate(.6)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 class="ttl">雪マジ<b>MAP</b> 26-27</h1>
+    <div class="seg" role="group" aria-label="出発地"><button id="oHome" aria-pressed="true">米泉町</button><button id="oGps" aria-pressed="false">📍 現在地</button></div>
+    <div class="gps" id="gpsMsg"></div>
+  </header>
+  <div id="map" aria-label="雪マジ対象スキー場の地図"></div>
+  <div class="legend"><span><i class="dot" style="background:var(--A)"></i>全日</span><span><i class="dot" style="background:var(--W)"></i>平日のみ</span><span><i class="dot" style="background:var(--L)"></i>曜日・期間限定</span><span><i class="dot" style="background:var(--U)"></i>未発表</span><span>太い白縁=滑走可</span></div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="スキー場名・県で検索" aria-label="検索">
+    <label class="chip" style="display:flex;align-items:center;gap:6px">行く日 <input type="date" id="day" style="border:0;min-height:36px;padding:0;background:none"></label>
+    <button class="chip" id="fFocus" aria-pressed="true">岐阜・長野・新潟</button>
+    <button class="chip" id="fUse" aria-pressed="false">この日に無料</button>
+    <button class="chip" id="fOpen" aria-pressed="false">滑走可のみ</button>
+    <button class="chip" id="fFav" aria-pressed="false">★ お気に入り</button>
+    <select class="chip" id="fTime" aria-label="所要時間"><option value="999">時間制限なし</option><option value="2">2時間以内</option><option value="3">3時間以内</option><option value="4">4時間以内</option><option value="6">6時間以内</option></select>
+    <select class="chip" id="sort" aria-label="並び順"><option value="t">近い順</option><option value="s">積雪が多い順</option><option value="c">交通費が安い順</option></select>
+  </div>
+  <div class="sum" id="sum">読み込み中…</div>
+  <ul class="list" id="list"></ul>
+</div>
+<div class="wrap foot">
+  <details open><summary><b>交通費の計算設定</b>(車)</summary>
+    <div class="set">
+      <label>燃費 (km/L)<input type="number" id="sEff" min="3" max="40" step="0.5" inputmode="decimal"></label>
+      <label>ガソリン (円/L)<input type="number" id="sGas" min="80" max="300" step="1" inputmode="numeric"></label>
+      <label>高速道路<select id="sHw"><option value="1">使う</option><option value="0">使わない</option></select></label>
+      <label>表示<select id="sRt"><option value="2">往復</option><option value="1">片道</option></select></label>
+      <label>人数で割り勘<input type="number" id="sPpl" min="1" max="8" step="1" inputmode="numeric"></label>
+    </div>
+  </details>
+  <p id="srcNote"></p>
+  <p>所要時間・交通費は直線距離からの<b>目安</b>です(道のり≒直線×1.3、高速80km/h・一般道40km/h、高速料金はNEXCO普通車の基本料金で概算)。雪マジの対象日・除外日はマジ部アプリで必ず確認してください。地図 ©国土地理院</p>
+</div>
+<div class="sheet" id="sheet" role="dialog" aria-labelledby="shName"><div class="in" id="shIn"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const TY={A:['全日利用可','#1c6fd1'],W:['平日のみ','#ff8a00'],D:['曜日限定','#d63384'],P:['期間限定','#d63384'],U:['未発表','#8a99a6']};
+const HOME=['金沢市米泉町',36.537,136.623];
+const HOL=new Set(['2026-12-29','2026-12-30','2026-12-31','2027-01-01','2027-01-02','2027-01-03','2027-01-11','2027-02-11','2027-02-23','2027-03-22']);
+const $=id=>document.getElementById(id);
+const ls={get(k,d){try{const v=localStorage.getItem('ym_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ym_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S=Object.assign({eff:15,gas:156,hw:1,rt:2,ppl:1,useGps:false},ls.get('set2',{}));
+let favs=new Set(ls.get('fav',[])),memos=ls.get('memo',{}),R=[],SN={resorts:{}},gpsPos=null,sel=-1;
+const F={focus:true,use:false,open:false,fav:false};
+const save=()=>ls.set('set2',S);
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+$('day').value=today();
+const origin=()=>S.useGps&&gpsPos?['現在地',gpsPos[0],gpsPos[1]]:HOME;
+const D=Math.PI/180;
+function hav(a,b,c,d){const x=Math.sin((c-a)*D/2)**2+Math.cos(a*D)*Math.cos(c*D)*Math.sin((d-b)*D/2)**2;return 12742*Math.asin(Math.sqrt(x))}
+function trip(r){const o=origin();const road=hav(o[1],o[2],r.lat,r.lng)*1.3+3;const hw=S.hw&&road>30?road*.8:0;const loc=road-hw;
+  const min=hw/80*60+loc/40*60+10;const toll=hw?Math.round((150+24.6*hw)*1.1/10)*10:0;const fuel=road/S.eff*S.gas;const k=+S.rt,p=Math.max(1,+S.ppl||1);
+  return{km:road,min,toll:toll*k,fuel:fuel*k,tot:(toll+fuel)*k/p}}
+const hm=m=>m>=60?Math.floor(m/60)+'時間'+(Math.round(m%60)?Math.round(m%60)+'分':''):Math.round(m)+'分';
+const yen=v=>'¥'+(Math.round(v/100)*100).toLocaleString();
+function useOn(t,ds){const d=new Date(ds+'T00:00');const wk=d.getDay()>0&&d.getDay()<6&&!HOL.has(ds);
+  if(t==='A')return[1,'この日は無料で使えます'];if(t==='W')return wk?[1,'平日なので無料で使えます']:[0,'土日祝・年末年始は対象外(平日のみ)'];
+  if(t==='U')return[2,'利用日が未発表。マジ部で確認'];return[2,(t==='D'?'曜日':'期間')+'限定。対象日をマジ部で確認']}
+const sn=r=>SN.resorts[r.name]||{};
+const isOpen=s=>!!s.status&&/滑走可/.test(s.status)&&!/不可/.test(s.status);
+const stTag=s=>s.status?`<span class="st" style="color:${isOpen(s)?'var(--ok)':'var(--mut)'}">${esc(s.status)}</span>`:'';
+const snowTxt=s=>s.snow!=null?`${s.snow}cm${s.snow_diff?`(${s.snow_diff>0?'+':''}${s.snow_diff})`:''}`:'';
+
+/* map */
+const map=L.map('map',{zoomControl:true,attributionControl:true}).setView([36.4,137.6],7);
+L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院</a>'}).addTo(map);
+const layer=L.layerGroup().addTo(map);let orgMk=null;
+function drawMap(vis){layer.clearLayers();
+  R.forEach((r,i)=>{if(!vis.has(i))return;const s=sn(r),op=isOpen(s);
+    L.circleMarker([r.lat,r.lng],{radius:i===sel?11:op?9:7,color:i===sel?'#0d2a3f':'#fff',weight:op||i===sel?3:1.5,fillColor:TY[r.yukimaji][1],fillOpacity:.95})
+     .bindTooltip(esc(r.name)+(s.snow!=null?' '+s.snow+'cm':''),{direction:'top'}).on('click',()=>open(i)).addTo(layer)});
+  const o=origin();if(orgMk)orgMk.remove();
+  orgMk=L.circleMarker([o[1],o[2]],{radius:8,color:'#fff',weight:2,fillColor:'#ff6a13',fillOpacity:1}).bindTooltip(esc(o[0])).addTo(map)}
+
+/* list */
+function render(){const q=$('q').value.trim(),ds=$('day').value||today(),mx=+$('fTime').value*60,so=$('sort').value;
+  const rows=R.map((r,i)=>({r,i,t:trip(r),u:useOn(r.yukimaji,ds),s:sn(r)})).filter(o=>(!q||(o.r.name+o.r.pref).includes(q))&&(!F.focus||o.r.focus||q)&&(!F.use||o.u[0]===1)&&(!F.open||isOpen(o.s))&&(!F.fav||favs.has(o.r.name))&&o.t.min<=mx);
+  rows.sort(so==='s'?(a,b)=>(b.s.snow??-1)-(a.s.snow??-1):so==='c'?(a,b)=>a.t.tot-b.t.tot:(a,b)=>a.t.min-b.t.min);
+  $('sum').textContent=`${rows.length} / ${R.length} スキー場 ・ ${origin()[0]}から ・ 交通費は${S.rt==2?'往復':'片道'}${S.ppl>1?'・'+S.ppl+'人割り':''}${SN.updated?' ・ 積雪 '+SN.updated+'更新':''}`;
+  $('list').innerHTML=rows.length?rows.map(o=>{const m=memos[o.r.name]||{};return `<li><button class="row" data-i="${o.i}"><i class="dot" style="background:${TY[o.r.yukimaji][1]};width:12px;height:12px"></i><span><span class="nm">${favs.has(o.r.name)?'<span class="fv">★</span> ':''}${esc(o.r.name)}</span><br><span class="sub"><span class="bdg" style="background:${TY[o.r.yukimaji][1]}">${TY[o.r.yukimaji][0]}</span>${stTag(o.s)}${esc(o.r.pref)}${o.s.snow!=null?' ・ 積雪'+esc(snowTxt(o.s)):m.snow?' ・ 積雪'+esc(m.snow)+'cm(メモ)':''}</span></span><span class="tm"><b>${hm(o.t.min)}</b><small>${yen(o.t.tot)}</small></span></button></li>`}).join(''):'<li class="sum">条件に合うスキー場がありません。フィルタを外してみてください。</li>';
+  drawMap(new Set(rows.map(o=>o.i)));if(sel>=0&&$('sheet').classList.contains('open'))open(sel,true)}
+$('list').addEventListener('click',e=>{const b=e.target.closest('.row');if(b)open(+b.dataset.i)});
+['q','day','fTime','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));
+for(const[id,k]of[['fFocus','focus'],['fUse','use'],['fOpen','open'],['fFav','fav']])$(id).onclick=()=>{F[k]=!F[k];$(id).setAttribute('aria-pressed',F[k]);render()};
+[['sEff','eff'],['sGas','gas'],['sHw','hw'],['sRt','rt'],['sPpl','ppl']].forEach(([id,k])=>{$(id).value=S[k];$(id).onchange=()=>{S[k]=+$(id).value||S[k];save();render()}});
+
+/* GPS */
+function setOrg(g){S.useGps=g;save();$('oHome').setAttribute('aria-pressed',!g);$('oGps').setAttribute('aria-pressed',g);if(g)locate();else{$('gpsMsg').textContent='';render()}}
+function locate(){if(!navigator.geolocation){$('gpsMsg').textContent='この端末では位置情報が使えません。米泉町で計算します。';return}
+  $('gpsMsg').textContent='現在地を取得中…';
+  navigator.geolocation.getCurrentPosition(p=>{gpsPos=[p.coords.latitude,p.coords.longitude];$('gpsMsg').textContent=`現在地を取得しました(誤差 約${Math.round(p.coords.accuracy)}m)`;render();map.setView(gpsPos,Math.max(map.getZoom(),8))},
+   e=>{gpsPos=null;$('gpsMsg').textContent=(e.code===1?'位置情報の利用が許可されていません。ブラウザの設定で許可してください。':'現在地を取得できませんでした。')+' 米泉町で計算します。';render()},{enableHighAccuracy:false,timeout:15000,maximumAge:300000})}
+$('oHome').onclick=()=>setOrg(false);$('oGps').onclick=()=>setOrg(true);
+
+/* sheet */
+const g=s=>'https://www.google.com/search?q='+encodeURIComponent(s);
+function open(i,keep){sel=i;const r=R[i],t=trip(r),ds=$('day').value||today(),u=useOn(r.yukimaji,ds),o=origin(),m=memos[r.name]||{},s=sn(r);
+  const dsj=new Date(ds+'T00:00').toLocaleDateString('ja-JP',{month:'numeric',day:'numeric',weekday:'short'});
+  const gm=mode=>`https://www.google.com/maps/dir/?api=1&origin=${o[1].toFixed(4)},${o[2].toFixed(4)}&destination=${encodeURIComponent(r.name+' '+r.pref)}&travelmode=${mode}`;
+  const crs=s.courses_open!=null?`${s.courses_open}<small style="font-size:14px"> / ${s.courses_total_official??s.courses_total??'?'}</small>`:(s.courses_total!=null?`全${s.courses_total}`:'—');
+  $('shIn').innerHTML=`<div class="grab"></div><div class="sh-h"><h2 class="ttl" id="shName">${esc(r.name)}</h2><button class="ib" id="fav" aria-label="お気に入り">${favs.has(r.name)?'★':'☆'}</button><button class="ib" id="cls" aria-label="閉じる">✕</button></div>
+  <div class="note">${esc(r.pref)} ・ ${esc(o[0])}から</div>
+  <div class="use" style="border-left:6px solid ${TY[r.yukimaji][1]}"><span class="bdg" style="background:${TY[r.yukimaji][1]}">雪マジ ${TY[r.yukimaji][0]}</span><div class="big">${dsj}:${u[0]===1?'◎ ':u[0]===0?'× ':'△ '}${u[1]}</div><div class="note">1施設につき2回まで無料、3回目以降は割引。マジ部のクーポンと身分証を窓口で提示。</div></div>
+  <div class="kp"><div><span>積雪</span><b>${s.snow!=null?s.snow+'cm':'—'}</b><span>${s.snow_diff?'前日比 '+(s.snow_diff>0?'+':'')+s.snow_diff+'cm':esc(s.quality||'')}</span></div><div><span>${s.courses_open!=null?'滑走可コース':'コース数'}</span><b>${crs}</b><span>${esc(s.status||'状況不明')}</span></div><div><span>更新</span><b style="font-size:16px">${esc(SN.updated?SN.updated.slice(5):'—')}</b><span>${s.matched&&s.matched!==r.name?'取得名: '+esc(s.matched):''}</span></div></div>
+  <div class="kp"><div><span>所要時間(片道)</span><b>${hm(t.min)}</b></div><div><span>交通費(${S.rt==2?'往復':'片道'}${S.ppl>1?'・1人':''})</span><b>${yen(t.tot)}</b></div><div><span>道のり</span><b>${Math.round(t.km)}km</b></div></div>
+  <div class="note">内訳:ガソリン ${yen(t.fuel)}${t.toll?' + 高速 '+yen(t.toll):''}(目安)</div>
+  <div class="lk"><a href="${gm('driving')}" target="_blank" rel="noopener">Googleマップでルート(車)</a><a href="${gm('transit')}" target="_blank" rel="noopener">電車・バスで行く</a>
+  <a class="sec" href="${g(r.name+' 積雪 ゲレンデ情報 滑走可能コース')}" target="_blank" rel="noopener">最新の積雪・コース状況</a><a class="sec" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(r.name+' ゲレンデマップ')}" target="_blank" rel="noopener">ゲレンデマップ</a>
+  <a class="sec" href="${g(r.name+' 公式サイト')}" target="_blank" rel="noopener">公式サイト</a><a class="sec" href="${g('マジ部 雪マジ '+r.name)}" target="_blank" rel="noopener">雪マジの対象日を確認</a></div>
+  <div class="memo"><b>自分用メモ</b><span class="note">(この端末に保存)</span><div class="two"><label>積雪(cm)<input id="mSnow" inputmode="numeric" value="${esc(m.snow)}"></label><label>滑走可能コース<input id="mCrs" value="${esc(m.crs)}"></label></div>
+  <label>メモ<textarea id="mTxt" rows="2">${esc(m.txt)}</textarea></label><div class="note" id="mAt">${m.at?'最終更新 '+esc(m.at):''}</div></div>`;
+  $('sheet').classList.add('open');if(!keep){render();map.panTo([r.lat,r.lng])}
+  $('cls').onclick=close;$('fav').onclick=()=>{favs.has(r.name)?favs.delete(r.name):favs.add(r.name);ls.set('fav',[...favs]);render()};
+  const sv=()=>{const d=new Date();memos[r.name]={snow:$('mSnow').value,crs:$('mCrs').value,txt:$('mTxt').value,at:(d.getMonth()+1)+'/'+d.getDate()+' '+d.getHours()+':'+String(d.getMinutes()).padStart(2,'0')};ls.set('memo',memos);$('mAt').textContent='最終更新 '+memos[r.name].at};
+  ['mSnow','mCrs','mTxt'].forEach(id=>$(id).onchange=()=>{sv();render()})}
+function close(){$('sheet').classList.remove('open');sel=-1;render()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+/* load */
+Promise.all([fetch('data/resorts.json').then(r=>r.json()),fetch('data/snow.json',{cache:'no-store'}).then(r=>r.ok?r.json():{resorts:{}}).catch(()=>({resorts:{}}))])
+ .then(([res,snow])=>{R=res;SN=snow||{resorts:{}};SN.resorts=SN.resorts||{};
+   $('srcNote').textContent=SN.updated?`積雪・滑走状況:${SN.updated} 自動取得(${Object.keys(SN.resorts).length}/${R.length}施設)。取得元の情報なので、出発前に公式サイトも確認してください。`:'積雪データはまだ取得されていません(GitHub Actionsの初回実行後に表示されます)。';
+   if(S.useGps)setOrg(true);else render()})
+ .catch(e=>{$('sum').textContent='データを読み込めませんでした:'+e.message});
+}
+</script>
+</body>
+</html>
