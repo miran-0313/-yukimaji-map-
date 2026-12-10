@@ -1,0 +1,1002 @@
+[
+ {
+  "name": "今金町ピリカスキー場",
+  "pref": "北海道",
+  "lat": 42.42,
+  "lng": 140.04,
+  "yukimaji": "W"
+ },
+ {
+  "name": "オロフレスキー場",
+  "pref": "北海道",
+  "lat": 42.53,
+  "lng": 141.12,
+  "yukimaji": "A"
+ },
+ {
+  "name": "国設阿寒湖畔スキー場【UTARA】",
+  "pref": "北海道",
+  "lat": 43.42,
+  "lng": 144.08,
+  "yukimaji": "A",
+  "aliases": [
+   "阿寒湖畔"
+  ]
+ },
+ {
+  "name": "札幌藻岩山スキー場",
+  "pref": "北海道",
+  "lat": 42.99,
+  "lng": 141.31,
+  "yukimaji": "W"
+ },
+ {
+  "name": "スノークルーズオーンズ",
+  "pref": "北海道",
+  "lat": 43.14,
+  "lng": 141.07,
+  "yukimaji": "A"
+ },
+ {
+  "name": "日高国際スキー場",
+  "pref": "北海道",
+  "lat": 42.88,
+  "lng": 142.44,
+  "yukimaji": "P"
+ },
+ {
+  "name": "富良野スキー場",
+  "pref": "北海道",
+  "lat": 43.32,
+  "lng": 142.35,
+  "yukimaji": "W"
+ },
+ {
+  "name": "星野リゾート トマム スキー場",
+  "pref": "北海道",
+  "lat": 43.06,
+  "lng": 142.62,
+  "yukimaji": "A"
+ },
+ {
+  "name": "マウントレースイスキー場",
+  "pref": "北海道",
+  "lat": 43.05,
+  "lng": 141.99,
+  "yukimaji": "U"
+ },
+ {
+  "name": "グリーンピア大沼スキー場",
+  "pref": "北海道",
+  "lat": 42.03,
+  "lng": 140.62,
+  "yukimaji": "A",
+  "aliases": [
+   "グリーンピア大沼"
+  ]
+ },
+ {
+  "name": "七戸町営スキー場",
+  "pref": "青森県",
+  "lat": 40.69,
+  "lng": 141.05,
+  "yukimaji": "A"
+ },
+ {
+  "name": "八甲田国際スキー場",
+  "pref": "青森県",
+  "lat": 40.65,
+  "lng": 140.85,
+  "yukimaji": "A"
+ },
+ {
+  "name": "網張温泉スキー場",
+  "pref": "岩手県",
+  "lat": 39.78,
+  "lng": 140.98,
+  "yukimaji": "W"
+ },
+ {
+  "name": "奥中山高原スキー場",
+  "pref": "岩手県",
+  "lat": 40.13,
+  "lng": 141.27,
+  "yukimaji": "A"
+ },
+ {
+  "name": "夏油高原スキー場",
+  "pref": "岩手県",
+  "lat": 39.21,
+  "lng": 140.87,
+  "yukimaji": "A"
+ },
+ {
+  "name": "雫石スキー場",
+  "pref": "岩手県",
+  "lat": 39.73,
+  "lng": 140.95,
+  "yukimaji": "W"
+ },
+ {
+  "name": "花巻市鉛温泉スキー場",
+  "pref": "岩手県",
+  "lat": 39.37,
+  "lng": 140.93,
+  "yukimaji": "A"
+ },
+ {
+  "name": "泉ヶ岳スキー場",
+  "pref": "宮城県",
+  "lat": 38.4,
+  "lng": 140.71,
+  "yukimaji": "A"
+ },
+ {
+  "name": "みやぎ蔵王七ヶ宿スキー場",
+  "pref": "宮城県",
+  "lat": 38,
+  "lng": 140.48,
+  "yukimaji": "W"
+ },
+ {
+  "name": "阿仁スキー場",
+  "pref": "秋田県",
+  "lat": 39.98,
+  "lng": 140.47,
+  "yukimaji": "A"
+ },
+ {
+  "name": "Asahi自然観スノーパーク",
+  "pref": "山形県",
+  "lat": 38.3,
+  "lng": 140.06,
+  "yukimaji": "A"
+ },
+ {
+  "name": "櫛引たらのきだいスキー場",
+  "pref": "山形県",
+  "lat": 38.66,
+  "lng": 139.8,
+  "yukimaji": "D"
+ },
+ {
+  "name": "グリーンバレー神室・神室スキー場",
+  "pref": "山形県",
+  "lat": 38.97,
+  "lng": 140.38,
+  "yukimaji": "A"
+ },
+ {
+  "name": "羽黒山スキー場",
+  "pref": "山形県",
+  "lat": 38.7,
+  "lng": 139.98,
+  "yukimaji": "D"
+ },
+ {
+  "name": "湯殿山スキー場",
+  "pref": "山形県",
+  "lat": 38.53,
+  "lng": 139.92,
+  "yukimaji": "W"
+ },
+ {
+  "name": "会津高原だいくらスキー場",
+  "pref": "福島県",
+  "lat": 37.12,
+  "lng": 139.71,
+  "yukimaji": "A"
+ },
+ {
+  "name": "会津高原南郷スキー場",
+  "pref": "福島県",
+  "lat": 37.25,
+  "lng": 139.55,
+  "yukimaji": "A"
+ },
+ {
+  "name": "猪苗代スキー場",
+  "pref": "福島県",
+  "lat": 37.59,
+  "lng": 140.07,
+  "yukimaji": "A"
+ },
+ {
+  "name": "北日光・高畑スキー場",
+  "pref": "福島県",
+  "lat": 37.03,
+  "lng": 139.53,
+  "yukimaji": "A"
+ },
+ {
+  "name": "グランデコスノーリゾート",
+  "pref": "福島県",
+  "lat": 37.69,
+  "lng": 140.1,
+  "yukimaji": "W"
+ },
+ {
+  "name": "裏磐梯スキー場",
+  "pref": "福島県",
+  "lat": 37.65,
+  "lng": 140.03,
+  "yukimaji": "A"
+ },
+ {
+  "name": "只見スキー場",
+  "pref": "福島県",
+  "lat": 37.35,
+  "lng": 139.31,
+  "yukimaji": "P"
+ },
+ {
+  "name": "沼尻スキー場",
+  "pref": "福島県",
+  "lat": 37.63,
+  "lng": 140.25,
+  "yukimaji": "A"
+ },
+ {
+  "name": "フェアリーランドかねやまスキー場",
+  "pref": "福島県",
+  "lat": 37.45,
+  "lng": 139.51,
+  "yukimaji": "W"
+ },
+ {
+  "name": "星野リゾート ネコマ マウンテン",
+  "pref": "福島県",
+  "lat": 37.64,
+  "lng": 140.08,
+  "yukimaji": "W"
+ },
+ {
+  "name": "リステルスキーファンタジア",
+  "pref": "福島県",
+  "lat": 37.6,
+  "lng": 140.16,
+  "yukimaji": "W"
+ },
+ {
+  "name": "日光湯元温泉スキー場",
+  "pref": "栃木県",
+  "lat": 36.81,
+  "lng": 139.42,
+  "yukimaji": "W"
+ },
+ {
+  "name": "ハンターマウンテン塩原",
+  "pref": "栃木県",
+  "lat": 36.95,
+  "lng": 139.73,
+  "yukimaji": "W"
+ },
+ {
+  "name": "草津温泉スキー場",
+  "pref": "群馬県",
+  "lat": 36.62,
+  "lng": 138.57,
+  "yukimaji": "A"
+ },
+ {
+  "name": "たんばらスキーパーク",
+  "pref": "群馬県",
+  "lat": 36.78,
+  "lng": 139.06,
+  "yukimaji": "W"
+ },
+ {
+  "name": "ノルンみなかみスキー場",
+  "pref": "群馬県",
+  "lat": 36.73,
+  "lng": 138.98,
+  "yukimaji": "W"
+ },
+ {
+  "name": "パルコール嬬恋リゾート",
+  "pref": "群馬県",
+  "lat": 36.48,
+  "lng": 138.43,
+  "yukimaji": "P"
+ },
+ {
+  "name": "Mt.T by 星野リゾート",
+  "pref": "群馬県",
+  "lat": 36.83,
+  "lng": 138.95,
+  "yukimaji": "A",
+  "aliases": [
+   "谷川岳天神平",
+   "Mt.T"
+  ]
+ },
+ {
+  "name": "水上高原 奥利根温泉 藤原スキー場",
+  "pref": "群馬県",
+  "lat": 36.89,
+  "lng": 139.03,
+  "yukimaji": "A"
+ },
+ {
+  "name": "カムイみさかスキー場",
+  "pref": "山梨県",
+  "lat": 35.55,
+  "lng": 138.68,
+  "yukimaji": "A"
+ },
+ {
+  "name": "ふじてんスノーリゾート",
+  "pref": "山梨県",
+  "lat": 35.45,
+  "lng": 138.65,
+  "yukimaji": "W"
+ },
+ {
+  "name": "池の平スノーパーク",
+  "pref": "長野県",
+  "lat": 36.11,
+  "lng": 138.22,
+  "yukimaji": "A",
+  "focus": true,
+  "aliases": [
+   "白樺湖池の平",
+   "池の平スノーパーク"
+  ]
+ },
+ {
+  "name": "御嶽スキー場",
+  "pref": "長野県",
+  "lat": 35.86,
+  "lng": 137.53,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "軽井沢プリンスホテルスキー場",
+  "pref": "長野県",
+  "lat": 36.33,
+  "lng": 138.63,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "木曽福島スキー場",
+  "pref": "長野県",
+  "lat": 35.92,
+  "lng": 137.6,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "車山高原スカイパークスキー場",
+  "pref": "長野県",
+  "lat": 36.09,
+  "lng": 138.19,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "さかえ倶楽部スキー場",
+  "pref": "長野県",
+  "lat": 36.92,
+  "lng": 138.57,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "Theきじまスノーパーク",
+  "pref": "長野県",
+  "lat": 36.86,
+  "lng": 138.37,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "爺ガ岳スキー場",
+  "pref": "長野県",
+  "lat": 36.58,
+  "lng": 137.82,
+  "yukimaji": "D",
+  "focus": true
+ },
+ {
+  "name": "志賀高原マウンテンリゾート",
+  "pref": "長野県",
+  "lat": 36.72,
+  "lng": 138.51,
+  "yukimaji": "W",
+  "focus": true,
+  "aliases": [
+   "志賀高原 焼額山スキー場",
+   "志賀高原 一の瀬"
+  ]
+ },
+ {
+  "name": "治部坂高原スキー場",
+  "pref": "長野県",
+  "lat": 35.37,
+  "lng": 137.66,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "シャトレーゼスキーバレー小海",
+  "pref": "長野県",
+  "lat": 36.04,
+  "lng": 138.48,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "シャトレーゼスキーバレー野辺山",
+  "pref": "長野県",
+  "lat": 35.95,
+  "lng": 138.46,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "白樺高原国際スキー場",
+  "pref": "長野県",
+  "lat": 36.14,
+  "lng": 138.27,
+  "yukimaji": "P",
+  "focus": true
+ },
+ {
+  "name": "しらかば2in1スキー場",
+  "pref": "長野県",
+  "lat": 36.16,
+  "lng": 138.3,
+  "yukimaji": "P",
+  "focus": true
+ },
+ {
+  "name": "信州松本野麦峠スキー場",
+  "pref": "長野県",
+  "lat": 36.04,
+  "lng": 137.6,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "スノーリゾート ロマンスの神様",
+  "pref": "長野県",
+  "lat": 36.85,
+  "lng": 138.42,
+  "yukimaji": "U",
+  "focus": true,
+  "aliases": [
+   "ロマンスの神様",
+   "木島平"
+  ]
+ },
+ {
+  "name": "高峰マウンテンパーク",
+  "pref": "長野県",
+  "lat": 36.41,
+  "lng": 138.45,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "白馬コルチナスキー場",
+  "pref": "長野県",
+  "lat": 36.8,
+  "lng": 137.85,
+  "yukimaji": "P",
+  "focus": true
+ },
+ {
+  "name": "白馬乗鞍温泉スキー場",
+  "pref": "長野県",
+  "lat": 36.79,
+  "lng": 137.87,
+  "yukimaji": "P",
+  "focus": true
+ },
+ {
+  "name": "ブランシュたかやまスキーリゾート",
+  "pref": "長野県",
+  "lat": 36.21,
+  "lng": 138.21,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "ヘブンスそのはら Snow World",
+  "pref": "長野県",
+  "lat": 35.47,
+  "lng": 137.7,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "八千穂高原スキー場",
+  "pref": "長野県",
+  "lat": 36.11,
+  "lng": 138.41,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "池の平温泉アルペンブリックスキー場",
+  "pref": "新潟県",
+  "lat": 36.87,
+  "lng": 138.18,
+  "yukimaji": "W",
+  "focus": true,
+  "aliases": [
+   "池の平温泉スキー場",
+   "アルペンブリック"
+  ]
+ },
+ {
+  "name": "糸魚川シーサイドバレースキー場",
+  "pref": "新潟県",
+  "lat": 36.91,
+  "lng": 137.92,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "奥只見丸山スキー場",
+  "pref": "新潟県",
+  "lat": 37.18,
+  "lng": 139.2,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "かぐらスキー場",
+  "pref": "新潟県",
+  "lat": 36.87,
+  "lng": 138.77,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "休暇村妙高ルンルンスキー場",
+  "pref": "新潟県",
+  "lat": 36.85,
+  "lng": 138.15,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "キューピットバレイ",
+  "pref": "新潟県",
+  "lat": 37.15,
+  "lng": 138.37,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "小出スキー場",
+  "pref": "新潟県",
+  "lat": 37.23,
+  "lng": 138.96,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "シャトー塩沢スキー場",
+  "pref": "新潟県",
+  "lat": 37.04,
+  "lng": 138.86,
+  "yukimaji": "D",
+  "focus": true
+ },
+ {
+  "name": "シャルマン火打スキー場",
+  "pref": "新潟県",
+  "lat": 36.95,
+  "lng": 138.06,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "須原スキー場",
+  "pref": "新潟県",
+  "lat": 37.25,
+  "lng": 139.05,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "胎内スキー場",
+  "pref": "新潟県",
+  "lat": 38.04,
+  "lng": 139.47,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "苗場スキー場",
+  "pref": "新潟県",
+  "lat": 36.79,
+  "lng": 138.78,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "ニノックススノーパーク",
+  "pref": "新潟県",
+  "lat": 37.92,
+  "lng": 139.46,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "ニュー・グリーンピア津南スキー場",
+  "pref": "新潟県",
+  "lat": 37,
+  "lng": 138.66,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "八海山麓スキー場",
+  "pref": "新潟県",
+  "lat": 37.1,
+  "lng": 138.92,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "ぶどうスノーリゾート",
+  "pref": "新潟県",
+  "lat": 38.32,
+  "lng": 139.55,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "舞子スノーリゾート",
+  "pref": "新潟県",
+  "lat": 36.98,
+  "lng": 138.82,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "松之山温泉スキー場",
+  "pref": "新潟県",
+  "lat": 37.07,
+  "lng": 138.6,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "ムイカスノーリゾート",
+  "pref": "新潟県",
+  "lat": 37.08,
+  "lng": 138.89,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "六日町八海山スキー場",
+  "pref": "新潟県",
+  "lat": 37.06,
+  "lng": 138.94,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "湯沢中里スノーリゾート",
+  "pref": "新潟県",
+  "lat": 36.86,
+  "lng": 138.8,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "あわすのスキー場",
+  "pref": "富山県",
+  "lat": 36.58,
+  "lng": 137.4,
+  "yukimaji": "A"
+ },
+ {
+  "name": "宇奈月温泉スキー場",
+  "pref": "富山県",
+  "lat": 36.81,
+  "lng": 137.58,
+  "yukimaji": "A"
+ },
+ {
+  "name": "たいらスキー場",
+  "pref": "富山県",
+  "lat": 36.43,
+  "lng": 136.95,
+  "yukimaji": "A"
+ },
+ {
+  "name": "タカンボースキー場",
+  "pref": "富山県",
+  "lat": 36.47,
+  "lng": 137.02,
+  "yukimaji": "A"
+ },
+ {
+  "name": "立山山麓スキー場",
+  "pref": "富山県",
+  "lat": 36.61,
+  "lng": 137.36,
+  "yukimaji": "W"
+ },
+ {
+  "name": "七尾コロサスキー場",
+  "pref": "石川県",
+  "lat": 37,
+  "lng": 136.92,
+  "yukimaji": "D"
+ },
+ {
+  "name": "福井和泉スキー場",
+  "pref": "福井県",
+  "lat": 35.88,
+  "lng": 136.68,
+  "yukimaji": "W"
+ },
+ {
+  "name": "スノーパーク イエティ",
+  "pref": "静岡県",
+  "lat": 35.27,
+  "lng": 138.75,
+  "yukimaji": "A"
+ },
+ {
+  "name": "ウイングヒルズ白鳥リゾート",
+  "pref": "岐阜県",
+  "lat": 35.92,
+  "lng": 136.87,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "郡上ヴァカンス村スキー場",
+  "pref": "岐阜県",
+  "lat": 35.84,
+  "lng": 136.82,
+  "yukimaji": "U",
+  "focus": true
+ },
+ {
+  "name": "スノーウェーブパーク白鳥高原",
+  "pref": "岐阜県",
+  "lat": 35.9,
+  "lng": 136.89,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "ダイナランド",
+  "pref": "岐阜県",
+  "lat": 35.98,
+  "lng": 136.93,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "高鷲スノーパーク",
+  "pref": "岐阜県",
+  "lat": 35.99,
+  "lng": 136.95,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "乗鞍高原 飛騨高山スキー場",
+  "pref": "岐阜県",
+  "lat": 36.1,
+  "lng": 137.45,
+  "yukimaji": "A",
+  "focus": true,
+  "aliases": [
+   "飛騨高山スキー場"
+  ]
+ },
+ {
+  "name": "ひだ流葉スキー場",
+  "pref": "岐阜県",
+  "lat": 36.28,
+  "lng": 137.3,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "飛騨ほおのき平スキー場",
+  "pref": "岐阜県",
+  "lat": 36.16,
+  "lng": 137.42,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "ひるがの高原スキー場",
+  "pref": "岐阜県",
+  "lat": 35.97,
+  "lng": 136.91,
+  "yukimaji": "W",
+  "focus": true
+ },
+ {
+  "name": "ホワイトピアたかす",
+  "pref": "岐阜県",
+  "lat": 35.95,
+  "lng": 136.92,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "鷲ヶ岳スキー場",
+  "pref": "岐阜県",
+  "lat": 36,
+  "lng": 136.98,
+  "yukimaji": "A",
+  "focus": true
+ },
+ {
+  "name": "Ohana Resort",
+  "pref": "滋賀県",
+  "lat": 35.57,
+  "lng": 136.06,
+  "yukimaji": "W",
+  "aliases": [
+   "国境高原",
+   "Ohana"
+  ]
+ },
+ {
+  "name": "氷ノ山国際スキー場",
+  "pref": "兵庫県",
+  "lat": 35.35,
+  "lng": 134.51,
+  "yukimaji": "A"
+ },
+ {
+  "name": "アップかんなべスキー場",
+  "pref": "兵庫県",
+  "lat": 35.5,
+  "lng": 134.69,
+  "yukimaji": "A"
+ },
+ {
+  "name": "神鍋高原 万場スキー場",
+  "pref": "兵庫県",
+  "lat": 35.51,
+  "lng": 134.71,
+  "yukimaji": "A"
+ },
+ {
+  "name": "若杉高原おおやスキー場",
+  "pref": "兵庫県",
+  "lat": 35.37,
+  "lng": 134.62,
+  "yukimaji": "A"
+ },
+ {
+  "name": "ちくさ高原スキー場",
+  "pref": "兵庫県",
+  "lat": 35.17,
+  "lng": 134.37,
+  "yukimaji": "A"
+ },
+ {
+  "name": "峰山高原リゾート ホワイトピーク",
+  "pref": "兵庫県",
+  "lat": 35.1,
+  "lng": 134.69,
+  "yukimaji": "A"
+ },
+ {
+  "name": "おじろスキー場",
+  "pref": "兵庫県",
+  "lat": 35.4,
+  "lng": 134.48,
+  "yukimaji": "A"
+ },
+ {
+  "name": "ばんしゅう戸倉スキー場",
+  "pref": "兵庫県",
+  "lat": 35.29,
+  "lng": 134.53,
+  "yukimaji": "D"
+ },
+ {
+  "name": "大山ますみず高原スノーパーク",
+  "pref": "鳥取県",
+  "lat": 35.36,
+  "lng": 133.53,
+  "yukimaji": "W"
+ },
+ {
+  "name": "琴引フォレストパーク",
+  "pref": "島根県",
+  "lat": 35.04,
+  "lng": 132.82,
+  "yukimaji": "A"
+ },
+ {
+  "name": "恩原高原スキー場",
+  "pref": "岡山県",
+  "lat": 35.28,
+  "lng": 133.98,
+  "yukimaji": "D"
+ },
+ {
+  "name": "恐羅漢スノーパーク",
+  "pref": "広島県",
+  "lat": 34.61,
+  "lng": 132.17,
+  "yukimaji": "A"
+ },
+ {
+  "name": "芸北高原 大佐スキー場",
+  "pref": "広島県",
+  "lat": 34.74,
+  "lng": 132.25,
+  "yukimaji": "A"
+ },
+ {
+  "name": "ひろしま県民の森",
+  "pref": "広島県",
+  "lat": 35.04,
+  "lng": 133.08,
+  "yukimaji": "A"
+ },
+ {
+  "name": "女鹿平温泉 めがひらスキー場",
+  "pref": "広島県",
+  "lat": 34.68,
+  "lng": 132.19,
+  "yukimaji": "W",
+  "aliases": [
+   "めがひら"
+  ]
+ },
+ {
+  "name": "ユートピアサイオト",
+  "pref": "広島県",
+  "lat": 34.71,
+  "lng": 132.23,
+  "yukimaji": "W"
+ },
+ {
+  "name": "りんご今日話国スキー場",
+  "pref": "広島県",
+  "lat": 34.98,
+  "lng": 133.04,
+  "yukimaji": "D"
+ },
+ {
+  "name": "石鎚スキー場",
+  "pref": "愛媛県",
+  "lat": 33.77,
+  "lng": 133.14,
+  "yukimaji": "A"
+ },
+ {
+  "name": "久万スキーランド",
+  "pref": "愛媛県",
+  "lat": 33.65,
+  "lng": 132.89,
+  "yukimaji": "W"
+ },
+ {
+  "name": "ソルファ・オダスキーゲレンデ",
+  "pref": "愛媛県",
+  "lat": 33.58,
+  "lng": 132.85,
+  "yukimaji": "W"
+ },
+ {
+  "name": "くじゅうスキー場",
+  "pref": "大分県",
+  "lat": 33.1,
+  "lng": 131.25,
+  "yukimaji": "W"
+ }
+]
