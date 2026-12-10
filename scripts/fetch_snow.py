@@ -119,13 +119,17 @@ def parse_tables(html: str) -> list[dict]:
 def match(resorts: list[dict], rows: list[dict]) -> tuple[dict, list[str]]:
     """完全一致 → 部分一致 → あいまい一致 の順に、1行を1施設にだけ割り当てる。"""
     keyed = {}
+    weak = (None, "シーズン終了")
     for row in rows:
-        keyed.setdefault(norm(row["name"]), row)
+        k = norm(row["name"])
+        # 同じ施設が複数ページにあるときは、状況が書いてある方・シーズン中の方を使う
+        if k not in keyed or (keyed[k]["status"] in weak and row["status"] not in weak):
+            keyed[k] = row
     claimed: set[str] = set()
     hits: dict[str, str] = {}
 
     def cands(r):
-        return [norm(c) for c in [r["name"], *r.get("aliases", [])]]
+        return [norm(c) for c in [*r.get("aliases", []), r["name"]]]  # aliasesを優先
 
     for r in resorts:  # 1) 完全一致
         k = next((n for n in cands(r) if n in keyed and n not in claimed), None)
@@ -136,7 +140,10 @@ def match(resorts: list[dict], rows: list[dict]) -> tuple[dict, list[str]]:
         if r["name"] in hits:
             continue
         for n in cands(r):
-            part = [k for k in keyed if k not in claimed and (n in k or k in n) and min(len(n), len(k)) >= 4]
+            part = [k for k in keyed if k not in claimed and (n in k or k in n) and min(len(n), len(k)) >= 3]
+            # 3文字の短い名前は、候補が1つだけのときに限る(誤一致を防ぐ)
+            if len(n) < 4 and len(part) != 1:
+                part = [k for k in part if min(len(n), len(k)) >= 4]
             if part:
                 k = min(part, key=lambda k: abs(len(k) - len(n)))
                 hits[r["name"]] = k
@@ -205,7 +212,12 @@ def main() -> int:
         "source": used,
         "resorts": found,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
-    UNMATCHED.write_text("\n".join(missing) + "\n", encoding="utf-8")
+    # 一致しなかった施設 + 取得元に載っている施設名の一覧(aliases探し用)
+    UNMATCHED.write_text(
+        "\n".join(missing)
+        + "\n\n----- 取得元に載っている施設名(aliasesに使う名前を探す用) -----\n"
+        + "\n".join(sorted({r["name"] for r in rows})) + "\n",
+        encoding="utf-8")
     print(f"matched {len(found)}/{len(resorts)}  (見つからなかった施設は data/unmatched.txt)")
     return 0
 
