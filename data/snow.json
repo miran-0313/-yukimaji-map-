@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-11 11:33",
+ "updated": "2026-12-11 19:53",
  "source": [
-  "https://surfsnow.jp/open/"
+  "https://surfsnow.jp/open/",
+  "https://surfsnow.jp/close/"
  ],
  "resorts": {
   "今金町ピリカスキー場": {
@@ -672,7 +673,7 @@
    "status": "一時運休",
    "snow": 50,
    "snow_diff": 0,
-   "quality": "湿雪",
+   "quality": "人工雪",
    "courses_total": 11,
    "matched": "スノーウェーブパーク白鳥高原"
   },
@@ -918,8 +919,8 @@
   },
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
-   "snow": 35,
-   "snow_diff": 0,
+   "snow": 25,
+   "snow_diff": -10,
    "quality": "湿雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
