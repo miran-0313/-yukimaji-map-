@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:53",
+ "updated": "2026-12-12 04:21",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -40,7 +40,7 @@
   "富良野スキー場": {
    "status": "一部滑走可",
    "snow": 80,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "アイスバーン",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -56,7 +56,7 @@
   "マウントレースイスキー場": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
@@ -96,7 +96,7 @@
   "夏油高原スキー場": {
    "status": "一時運休",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 24,
    "matched": "夏油高原スキー場"
@@ -104,7 +104,7 @@
   "雫石スキー場": {
    "status": "オープン前",
    "snow": 25,
-   "snow_diff": 25,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 20,
    "matched": "雫石スキー場"
@@ -662,7 +662,7 @@
    "matched": "スノーパーク イエティ"
   },
   "ウイングヒルズ白鳥リゾート": {
-   "status": "オープン前",
+   "status": "一時運休",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -920,7 +920,7 @@
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
    "snow": 25,
-   "snow_diff": -10,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
