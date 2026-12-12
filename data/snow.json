@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 04:21",
+ "updated": "2026-12-12 11:24",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -57,7 +57,7 @@
    "status": "一部滑走可",
    "snow": 30,
    "snow_diff": 0,
-   "quality": "湿雪",
+   "quality": "パウダースノー",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
   },
