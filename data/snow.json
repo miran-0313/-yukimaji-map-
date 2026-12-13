@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 18:04",
+ "updated": "2026-12-14 02:26",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -56,7 +56,7 @@
   "マウントレースイスキー場": {
    "status": "一部滑走不可",
    "snow": 40,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "パウダースノー",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
@@ -230,9 +230,9 @@
    "matched": "日光湯元温泉スキー場"
   },
   "ハンターマウンテン塩原": {
-   "status": "閉鎖中",
-   "snow": 0,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
@@ -246,9 +246,9 @@
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
-   "status": "一時運休",
-   "snow": 0,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
@@ -438,7 +438,7 @@
    "matched": "ヘブンスそのはら SNOW WORLD"
   },
   "八千穂高原スキー場": {
-   "status": "一時運休",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -646,9 +646,9 @@
    "matched": "七尾コロサスキー場"
   },
   "福井和泉スキー場": {
-   "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 6,
    "matched": "福井和泉スキー場"
@@ -886,7 +886,7 @@
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
   "スノークルーズオーンズ": {
-   "status": "オープン前",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -919,7 +919,7 @@
   },
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
-   "snow": 25,
+   "snow": 45,
    "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 33,
