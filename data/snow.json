@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 02:26",
+ "updated": "2026-12-14 09:46",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -191,8 +191,8 @@
   },
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": 35,
+   "snow_diff": 5,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -230,7 +230,7 @@
    "matched": "日光湯元温泉スキー場"
   },
   "ハンターマウンテン塩原": {
-   "status": null,
+   "status": "一時運休",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -246,7 +246,7 @@
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
-   "status": null,
+   "status": "一時運休",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -438,7 +438,7 @@
    "matched": "ヘブンスそのはら SNOW WORLD"
   },
   "八千穂高原スキー場": {
-   "status": null,
+   "status": "一時運休",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -646,7 +646,7 @@
    "matched": "七尾コロサスキー場"
   },
   "福井和泉スキー場": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -655,8 +655,8 @@
   },
   "スノーパーク イエティ": {
    "status": "一部滑走可",
-   "snow": 40,
-   "snow_diff": 0,
+   "snow": 30,
+   "snow_diff": -10,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "スノーパーク イエティ"
@@ -886,7 +886,7 @@
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
   "スノークルーズオーンズ": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
    "quality": null,
