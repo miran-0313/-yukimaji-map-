@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 18:29",
+ "updated": "2026-12-15 03:58",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -40,7 +40,7 @@
   "富良野スキー場": {
    "status": "一部滑走可",
    "snow": 85,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": "パウダースノー",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -95,8 +95,8 @@
   },
   "夏油高原スキー場": {
    "status": "一時運休",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 24,
    "matched": "夏油高原スキー場"
@@ -192,7 +192,7 @@
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
    "snow": 35,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -656,7 +656,7 @@
   "スノーパーク イエティ": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": -10,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "スノーパーク イエティ"
@@ -671,9 +671,9 @@
   },
   "スノーウェーブパーク白鳥高原": {
    "status": "一時運休",
-   "snow": 50,
-   "snow_diff": 0,
-   "quality": "人工雪",
+   "snow": null,
+   "snow_diff": null,
+   "quality": null,
    "courses_total": 11,
    "matched": "スノーウェーブパーク白鳥高原"
   },
@@ -935,8 +935,8 @@
   },
   "スノーリゾート ロマンスの神様": {
    "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 10,
    "matched": "スノーリゾート ロマンスの神様（旧 木島平スキー場）"
