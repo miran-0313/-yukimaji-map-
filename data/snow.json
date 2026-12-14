@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:46",
+ "updated": "2026-12-14 18:29",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -39,9 +39,9 @@
   },
   "富良野スキー場": {
    "status": "一部滑走可",
-   "snow": 80,
-   "snow_diff": 0,
-   "quality": "アイスバーン",
+   "snow": 85,
+   "snow_diff": 5,
+   "quality": "パウダースノー",
    "courses_total": 28,
    "matched": "富良野スキー場"
   },
