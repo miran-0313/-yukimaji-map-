@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 15:31",
+ "updated": "2026-12-16 00:23",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -919,8 +919,8 @@
   },
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
-   "snow": 42,
-   "snow_diff": -3,
+   "snow": 47,
+   "snow_diff": 2,
    "quality": "湿雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
