@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:23",
+ "updated": "2026-12-16 07:55",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -39,8 +39,8 @@
   },
   "富良野スキー場": {
    "status": "一部滑走可",
-   "snow": 90,
-   "snow_diff": 5,
+   "snow": 85,
+   "snow_diff": -5,
    "quality": "乾雪",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -104,7 +104,7 @@
   "雫石スキー場": {
    "status": "オープン前",
    "snow": 20,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 20,
    "matched": "雫石スキー場"
@@ -737,7 +737,7 @@
    "status": "一部滑走可",
    "snow": 50,
    "snow_diff": 0,
-   "quality": "シャバ雪",
+   "quality": "人工雪",
    "courses_total": 13,
    "matched": "鷲ヶ岳スキー場"
   },
@@ -920,7 +920,7 @@
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
    "snow": 47,
-   "snow_diff": 2,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
