@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 23:11",
+ "updated": "2026-12-17 04:24",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -40,7 +40,7 @@
   "富良野スキー場": {
    "status": "一部滑走可",
    "snow": 85,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "乾雪",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -126,9 +126,9 @@
    "matched": "みやぎ蔵王七ヶ宿スキー場"
   },
   "阿仁スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 5,
    "matched": "阿仁スキー場"
