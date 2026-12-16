@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 13:16",
+ "updated": "2026-12-16 18:29",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -534,9 +534,9 @@
    "matched": "胎内スキー場"
   },
   "苗場スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 24,
    "matched": "苗場スキー場"
