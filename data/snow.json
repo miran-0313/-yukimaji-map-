@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 07:55",
+ "updated": "2026-12-16 13:16",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -193,7 +193,7 @@
    "status": "一部滑走可",
    "snow": 35,
    "snow_diff": 0,
-   "quality": "アイスバーン",
+   "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
   },
@@ -935,8 +935,8 @@
   },
   "スノーリゾート ロマンスの神様": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 10,
    "matched": "スノーリゾート ロマンスの神様（旧 木島平スキー場）"
