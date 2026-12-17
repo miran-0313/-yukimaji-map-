@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 10:46",
+ "updated": "2026-12-17 18:37",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -343,8 +343,8 @@
   },
   "爺ガ岳スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 5,
    "matched": "爺ガ岳スキー場"
@@ -398,9 +398,9 @@
    "matched": "しらかば2in1スキー場"
   },
   "信州松本野麦峠スキー場": {
-   "status": null,
-   "snow": null,
-   "snow_diff": null,
+   "status": "オープン前",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 12,
    "matched": "信州松本 野麦峠スキー場"
@@ -503,8 +503,8 @@
   },
   "シャトー塩沢スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 7,
    "matched": "シャトー塩沢"
@@ -662,10 +662,10 @@
    "matched": "スノーパーク イエティ"
   },
   "ウイングヒルズ白鳥リゾート": {
-   "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 50,
+   "snow_diff": 50,
+   "quality": "人工雪",
    "courses_total": 9,
    "matched": "ウイングヒルズ白鳥リゾート"
   },
