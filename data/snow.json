@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 04:24",
+ "updated": "2026-12-17 10:46",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -55,9 +55,9 @@
   },
   "マウントレースイスキー場": {
    "status": "一部滑走不可",
-   "snow": 40,
-   "snow_diff": 0,
-   "quality": "パウダースノー",
+   "snow": 35,
+   "snow_diff": -5,
+   "quality": "乾雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
   },
@@ -191,8 +191,8 @@
   },
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
-   "snow": 35,
-   "snow_diff": 0,
+   "snow": 30,
+   "snow_diff": -5,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -246,10 +246,10 @@
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
-   "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "湿雪",
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
   },
@@ -646,9 +646,9 @@
    "matched": "七尾コロサスキー場"
   },
   "福井和泉スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 6,
    "matched": "福井和泉スキー場"
@@ -671,9 +671,9 @@
   },
   "スノーウェーブパーク白鳥高原": {
    "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "snow": 50,
+   "snow_diff": 50,
+   "quality": "人工雪",
    "courses_total": 11,
    "matched": "スノーウェーブパーク白鳥高原"
   },
