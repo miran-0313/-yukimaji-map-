@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 18:37",
+ "updated": "2026-12-18 00:45",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -56,7 +56,7 @@
   "マウントレースイスキー場": {
    "status": "一部滑走不可",
    "snow": 35,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "乾雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
@@ -192,7 +192,7 @@
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -239,8 +239,8 @@
   },
   "草津温泉スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 10,
    "matched": "草津温泉スキー場"
@@ -248,7 +248,7 @@
   "たんばらスキーパーク": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
@@ -664,7 +664,7 @@
   "ウイングヒルズ白鳥リゾート": {
    "status": "一部滑走可",
    "snow": 50,
-   "snow_diff": 50,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 9,
    "matched": "ウイングヒルズ白鳥リゾート"
@@ -672,7 +672,7 @@
   "スノーウェーブパーク白鳥高原": {
    "status": "一時運休",
    "snow": 50,
-   "snow_diff": 50,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 11,
    "matched": "スノーウェーブパーク白鳥高原"
@@ -798,10 +798,10 @@
    "matched": "ばんしゅう戸倉スキー場"
   },
   "琴引フォレストパーク": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 40,
+   "snow_diff": 0,
+   "quality": "人工雪",
    "courses_total": 7,
    "matched": "琴引フォレストパーク"
   },
@@ -886,7 +886,7 @@
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
   "スノークルーズオーンズ": {
-   "status": "オープン前",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
