@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:28",
+ "updated": "2026-12-18 18:25",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -87,8 +87,8 @@
   },
   "奥中山高原スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 5,
+   "snow_diff": 5,
    "quality": null,
    "courses_total": 11,
    "matched": "奥中山高原スキー場"
@@ -231,8 +231,8 @@
   },
   "ハンターマウンテン塩原": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 30,
+   "snow": 40,
+   "snow_diff": 40,
    "quality": "人工雪",
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
@@ -702,7 +702,7 @@
    "matched": "飛騨高山スキー場"
   },
   "ひだ流葉スキー場": {
-   "status": "オープン前",
+   "status": "滑走不可",
    "snow": null,
    "snow_diff": null,
    "quality": null,
