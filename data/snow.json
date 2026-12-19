@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:42",
+ "updated": "2026-12-19 09:23",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -39,8 +39,8 @@
   },
   "富良野スキー場": {
    "status": "一部滑走可",
-   "snow": 90,
-   "snow_diff": 5,
+   "snow": 100,
+   "snow_diff": 10,
    "quality": "新雪",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -55,9 +55,9 @@
   },
   "マウントレースイスキー場": {
    "status": "一部滑走不可",
-   "snow": 40,
-   "snow_diff": 5,
-   "quality": "湿雪",
+   "snow": 60,
+   "snow_diff": 20,
+   "quality": "新雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
   },
@@ -88,7 +88,7 @@
   "奥中山高原スキー場": {
    "status": "オープン前",
    "snow": 5,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 11,
    "matched": "奥中山高原スキー場"
@@ -103,8 +103,8 @@
   },
   "雫石スキー場": {
    "status": "オープン前",
-   "snow": 10,
-   "snow_diff": -10,
+   "snow": 20,
+   "snow_diff": 10,
    "quality": null,
    "courses_total": 20,
    "matched": "雫石スキー場"
@@ -190,9 +190,9 @@
    "matched": "絶景・猪苗代スキー場"
   },
   "グランデコスノーリゾート": {
-   "status": "滑走不可",
-   "snow": 30,
-   "snow_diff": 0,
+   "status": "一部滑走可",
+   "snow": 40,
+   "snow_diff": 10,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -232,7 +232,7 @@
   "ハンターマウンテン塩原": {
    "status": "一部滑走可",
    "snow": 40,
-   "snow_diff": 40,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
@@ -286,10 +286,10 @@
    "matched": "水上高原・奥利根温泉 藤原スキー場"
   },
   "カムイみさかスキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "人工雪",
    "courses_total": 5,
    "matched": "カムイみさかスキー場"
   },
@@ -806,9 +806,9 @@
    "matched": "琴引フォレストパーク"
   },
   "恩原高原スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 4,
    "matched": "恩原高原スキー場"
@@ -832,7 +832,7 @@
   "女鹿平温泉 めがひらスキー場": {
    "status": "一部滑走可",
    "snow": 50,
-   "snow_diff": 50,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 7,
    "matched": "めがひらスキー場"
@@ -920,7 +920,7 @@
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
    "snow": 35,
-   "snow_diff": -12,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
