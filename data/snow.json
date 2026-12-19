@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 09:23",
+ "updated": "2026-12-19 18:03",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -95,9 +95,9 @@
   },
   "夏油高原スキー場": {
    "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "湿雪",
    "courses_total": 24,
    "matched": "夏油高原スキー場"
   },
