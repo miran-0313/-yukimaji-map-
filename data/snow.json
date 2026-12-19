@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 23:57",
+ "updated": "2026-12-20 08:50",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -39,9 +39,9 @@
   },
   "富良野スキー場": {
    "status": "一部滑走可",
-   "snow": 100,
-   "snow_diff": 10,
-   "quality": "新雪",
+   "snow": 130,
+   "snow_diff": 30,
+   "quality": "パウダースノー",
    "courses_total": 28,
    "matched": "富良野スキー場"
   },
@@ -54,8 +54,8 @@
    "matched": "星野リゾート トマム スキー場"
   },
   "マウントレースイスキー場": {
-   "status": "一部滑走不可",
-   "snow": 60,
+   "status": "一部滑走可",
+   "snow": 80,
    "snow_diff": 20,
    "quality": "新雪",
    "courses_total": 18,
@@ -94,17 +94,17 @@
    "matched": "奥中山高原スキー場"
   },
   "夏油高原スキー場": {
-   "status": "一時運休",
-   "snow": 30,
+   "status": "一部滑走可",
+   "snow": 60,
    "snow_diff": 30,
-   "quality": "湿雪",
+   "quality": "パウダースノー",
    "courses_total": 24,
    "matched": "夏油高原スキー場"
   },
   "雫石スキー場": {
    "status": "オープン前",
    "snow": 20,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 20,
    "matched": "雫石スキー場"
@@ -192,7 +192,7 @@
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
    "snow": 40,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -288,7 +288,7 @@
   "カムイみさかスキー場": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "カムイみさかスキー場"
@@ -438,10 +438,10 @@
    "matched": "ヘブンスそのはら SNOW WORLD"
   },
   "八千穂高原スキー場": {
-   "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "新雪",
    "courses_total": 8,
    "matched": "八千穂高原スキー場"
   },
@@ -655,8 +655,8 @@
   },
   "スノーパーク イエティ": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": 40,
+   "snow_diff": 10,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "スノーパーク イエティ"
@@ -966,10 +966,10 @@
    "matched": "Ohana Resort（旧名称 国境スノーパーク）"
   },
   "峰山高原リゾート ホワイトピーク": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
-   "quality": null,
+   "quality": "人工雪",
    "courses_total": 3,
    "matched": "峰山高原リゾート"
   },
