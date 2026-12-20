@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 08:50",
+ "updated": "2026-12-20 18:15",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -535,8 +535,8 @@
   },
   "苗場スキー場": {
    "status": "滑走不可",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": 3,
+   "snow_diff": 3,
    "quality": null,
    "courses_total": 24,
    "matched": "苗場スキー場"
