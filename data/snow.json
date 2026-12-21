@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-21 09:22",
+ "updated": "2026-12-21 19:24",
  "source": [
-  "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
  ],
  "resorts": {
@@ -167,8 +166,8 @@
   },
   "会津高原だいくらスキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 5,
+   "snow_diff": 5,
    "quality": null,
    "courses_total": 12,
    "matched": "会津高原だいくらスキー場"
@@ -334,18 +333,18 @@
    "matched": "車山高原SKYPARKスキー場"
   },
   "さかえ倶楽部スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 10,
+   "snow_diff": 10,
    "quality": null,
    "courses_total": 9,
    "matched": "さかえ倶楽部スキー場"
   },
   "爺ガ岳スキー場": {
    "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
-   "quality": null,
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "人工雪",
    "courses_total": 5,
    "matched": "爺ガ岳スキー場"
   },
@@ -738,7 +737,7 @@
    "snow": 50,
    "snow_diff": 0,
    "quality": "人工雪",
-   "courses_total": 13,
+   "courses_total": 14,
    "matched": "鷲ヶ岳スキー場"
   },
   "氷ノ山国際スキー場": {
@@ -919,9 +918,9 @@
   },
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
-   "snow": 52,
-   "snow_diff": 17,
-   "quality": "新雪",
+   "snow": 60,
+   "snow_diff": 25,
+   "quality": "乾雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
   },
@@ -935,8 +934,8 @@
   },
   "スノーリゾート ロマンスの神様": {
    "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": 20,
+   "snow_diff": 20,
    "quality": null,
    "courses_total": 10,
    "matched": "スノーリゾート ロマンスの神様（旧 木島平スキー場）"
