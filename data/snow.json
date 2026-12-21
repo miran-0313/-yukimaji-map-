@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-21 19:24",
+ "updated": "2026-12-22 03:52",
  "source": [
+  "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
  ],
  "resorts": {
@@ -55,7 +56,7 @@
   "マウントレースイスキー場": {
    "status": "全面滑走可",
    "snow": 75,
-   "snow_diff": -5,
+   "snow_diff": 0,
    "quality": "乾雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
@@ -85,9 +86,9 @@
    "matched": "網張温泉スキー場"
   },
   "奥中山高原スキー場": {
-   "status": "オープン前",
-   "snow": 5,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 11,
    "matched": "奥中山高原スキー場"
@@ -95,7 +96,7 @@
   "夏油高原スキー場": {
    "status": "一部滑走可",
    "snow": 70,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "乾雪",
    "courses_total": 24,
    "matched": "夏油高原スキー場"
@@ -159,7 +160,7 @@
   "湯殿山スキー場": {
    "status": "オープン前",
    "snow": 20,
-   "snow_diff": 20,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 4,
    "matched": "湯殿山スキー場"
@@ -167,15 +168,15 @@
   "会津高原だいくらスキー場": {
    "status": "オープン前",
    "snow": 5,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 12,
    "matched": "会津高原だいくらスキー場"
   },
   "会津高原南郷スキー場": {
-   "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "status": null,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 12,
    "matched": "会津高原南郷スキー場"
@@ -191,7 +192,7 @@
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
    "snow": 45,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -231,23 +232,23 @@
   "ハンターマウンテン塩原": {
    "status": "一部滑走可",
    "snow": 50,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "新雪",
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
   },
   "草津温泉スキー場": {
-   "status": "オープン前",
-   "snow": 30,
+   "status": "一部滑走可",
+   "snow": 20,
    "snow_diff": 0,
-   "quality": "新雪",
+   "quality": "人工雪",
    "courses_total": 10,
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
    "status": "一部滑走可",
    "snow": 40,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
@@ -335,7 +336,7 @@
   "さかえ倶楽部スキー場": {
    "status": "滑走不可",
    "snow": 10,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 9,
    "matched": "さかえ倶楽部スキー場"
@@ -343,7 +344,7 @@
   "爺ガ岳スキー場": {
    "status": "オープン前",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "爺ガ岳スキー場"
@@ -351,7 +352,7 @@
   "志賀高原マウンテンリゾート": {
    "status": "一部滑走可",
    "snow": 40,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "新雪",
    "courses_total": 20,
    "matched": "志賀高原 焼額山スキー場"
@@ -359,7 +360,7 @@
   "治部坂高原スキー場": {
    "status": "オープン前",
    "snow": 15,
-   "snow_diff": 15,
+   "snow_diff": 0,
    "quality": "新雪",
    "courses_total": 4,
    "matched": "治部坂高原スキー場"
@@ -391,7 +392,7 @@
   "しらかば2in1スキー場": {
    "status": "一部滑走可",
    "snow": 50,
-   "snow_diff": 20,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 9,
    "matched": "しらかば2in1スキー場"
@@ -535,7 +536,7 @@
   "苗場スキー場": {
    "status": "滑走不可",
    "snow": 15,
-   "snow_diff": 12,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 24,
    "matched": "苗場スキー場"
@@ -647,7 +648,7 @@
   "福井和泉スキー場": {
    "status": "滑走不可",
    "snow": 5,
-   "snow_diff": 5,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 6,
    "matched": "福井和泉スキー場"
@@ -701,7 +702,7 @@
    "matched": "飛騨高山スキー場"
   },
   "ひだ流葉スキー場": {
-   "status": "滑走不可",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -885,7 +886,7 @@
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
   "スノークルーズオーンズ": {
-   "status": "オープン前",
+   "status": null,
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -919,7 +920,7 @@
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
    "snow": 60,
-   "snow_diff": 25,
+   "snow_diff": 0,
    "quality": "乾雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
@@ -935,7 +936,7 @@
   "スノーリゾート ロマンスの神様": {
    "status": "オープン前",
    "snow": 20,
-   "snow_diff": 20,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 10,
    "matched": "スノーリゾート ロマンスの神様（旧 木島平スキー場）"
