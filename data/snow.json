@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:13",
+ "updated": "2026-12-21 09:22",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -22,9 +22,9 @@
    "matched": "オロフレスキー場"
   },
   "札幌藻岩山スキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "一部滑走可",
+   "snow": 40,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 10,
    "matched": "札幌藻岩山スキー場"
@@ -40,7 +40,7 @@
   "富良野スキー場": {
    "status": "一部滑走可",
    "snow": 130,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "パウダースノー",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -54,10 +54,10 @@
    "matched": "星野リゾート トマム スキー場"
   },
   "マウントレースイスキー場": {
-   "status": "一部滑走可",
-   "snow": 80,
-   "snow_diff": 20,
-   "quality": "新雪",
+   "status": "全面滑走可",
+   "snow": 75,
+   "snow_diff": -5,
+   "quality": "乾雪",
    "courses_total": 18,
    "matched": "マウントレースイスキー場"
   },
@@ -95,9 +95,9 @@
   },
   "夏油高原スキー場": {
    "status": "一部滑走可",
-   "snow": 60,
-   "snow_diff": 30,
-   "quality": "パウダースノー",
+   "snow": 70,
+   "snow_diff": 10,
+   "quality": "乾雪",
    "courses_total": 24,
    "matched": "夏油高原スキー場"
   },
@@ -127,16 +127,16 @@
   },
   "阿仁スキー場": {
    "status": "滑走不可",
-   "snow": 0,
+   "snow": 10,
    "snow_diff": 0,
    "quality": null,
    "courses_total": 5,
    "matched": "阿仁スキー場"
   },
   "櫛引たらのきだいスキー場": {
-   "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "status": "滑走不可",
+   "snow": 0,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 7,
    "matched": "櫛引たらのきだいスキー場"
@@ -159,8 +159,8 @@
   },
   "湯殿山スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
+   "snow": 20,
+   "snow_diff": 20,
    "quality": null,
    "courses_total": 4,
    "matched": "湯殿山スキー場"
@@ -191,8 +191,8 @@
   },
   "グランデコスノーリゾート": {
    "status": "一部滑走可",
-   "snow": 40,
-   "snow_diff": 0,
+   "snow": 45,
+   "snow_diff": 5,
    "quality": "湿雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
@@ -231,24 +231,24 @@
   },
   "ハンターマウンテン塩原": {
    "status": "一部滑走可",
-   "snow": 40,
-   "snow_diff": 0,
-   "quality": "人工雪",
+   "snow": 50,
+   "snow_diff": 10,
+   "quality": "新雪",
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
   },
   "草津温泉スキー場": {
    "status": "オープン前",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "新雪",
    "courses_total": 10,
    "matched": "草津温泉スキー場"
   },
   "たんばらスキーパーク": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": 40,
+   "snow_diff": 10,
    "quality": null,
    "courses_total": 8,
    "matched": "たんばらスキーパーク"
@@ -351,17 +351,17 @@
   },
   "志賀高原マウンテンリゾート": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
-   "quality": "人工雪",
+   "snow": 40,
+   "snow_diff": 10,
+   "quality": "新雪",
    "courses_total": 20,
    "matched": "志賀高原 焼額山スキー場"
   },
   "治部坂高原スキー場": {
    "status": "オープン前",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "snow": 15,
+   "snow_diff": 15,
+   "quality": "新雪",
    "courses_total": 4,
    "matched": "治部坂高原スキー場"
   },
@@ -391,16 +391,16 @@
   },
   "しらかば2in1スキー場": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": 50,
+   "snow_diff": 20,
    "quality": "人工雪",
    "courses_total": 9,
    "matched": "しらかば2in1スキー場"
   },
   "信州松本野麦峠スキー場": {
    "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 12,
    "matched": "信州松本 野麦峠スキー場"
@@ -440,7 +440,7 @@
   "八千穂高原スキー場": {
    "status": "一部滑走可",
    "snow": 30,
-   "snow_diff": 30,
+   "snow_diff": 0,
    "quality": "新雪",
    "courses_total": 8,
    "matched": "八千穂高原スキー場"
@@ -503,8 +503,8 @@
   },
   "シャトー塩沢スキー場": {
    "status": "オープン前",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": null,
+   "snow_diff": null,
    "quality": null,
    "courses_total": 7,
    "matched": "シャトー塩沢"
@@ -535,8 +535,8 @@
   },
   "苗場スキー場": {
    "status": "滑走不可",
-   "snow": 3,
-   "snow_diff": 3,
+   "snow": 15,
+   "snow_diff": 12,
    "quality": null,
    "courses_total": 24,
    "matched": "苗場スキー場"
@@ -647,8 +647,8 @@
   },
   "福井和泉スキー場": {
    "status": "滑走不可",
-   "snow": 0,
-   "snow_diff": 0,
+   "snow": 5,
+   "snow_diff": 5,
    "quality": null,
    "courses_total": 6,
    "matched": "福井和泉スキー場"
@@ -656,7 +656,7 @@
   "スノーパーク イエティ": {
    "status": "一部滑走可",
    "snow": 40,
-   "snow_diff": 10,
+   "snow_diff": 0,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "スノーパーク イエティ"
@@ -681,7 +681,7 @@
    "status": "一部滑走可",
    "snow": 60,
    "snow_diff": 0,
-   "quality": "人工雪",
+   "quality": "新雪",
    "courses_total": 20,
    "matched": "ダイナランド"
   },
@@ -919,9 +919,9 @@
   },
   "星野リゾート ネコマ マウンテン": {
    "status": "一部滑走可",
-   "snow": 35,
-   "snow_diff": 0,
-   "quality": "湿雪",
+   "snow": 52,
+   "snow_diff": 17,
+   "quality": "新雪",
    "courses_total": 33,
    "matched": "星野リゾート ネコマ マウンテン(旧アルツ磐梯＆猫魔スキー場）"
   },
