@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 03:52",
+ "updated": "2026-12-22 11:39",
  "source": [
   "https://surfsnow.jp/open/",
   "https://surfsnow.jp/close/"
@@ -39,8 +39,8 @@
   },
   "富良野スキー場": {
    "status": "一部滑走可",
-   "snow": 130,
-   "snow_diff": 0,
+   "snow": 110,
+   "snow_diff": -20,
    "quality": "パウダースノー",
    "courses_total": 28,
    "matched": "富良野スキー場"
@@ -86,7 +86,7 @@
    "matched": "網張温泉スキー場"
   },
   "奥中山高原スキー場": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -95,8 +95,8 @@
   },
   "夏油高原スキー場": {
    "status": "一部滑走可",
-   "snow": 70,
-   "snow_diff": 0,
+   "snow": 68,
+   "snow_diff": -2,
    "quality": "乾雪",
    "courses_total": 24,
    "matched": "夏油高原スキー場"
@@ -174,7 +174,7 @@
    "matched": "会津高原だいくらスキー場"
   },
   "会津高原南郷スキー場": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -193,7 +193,7 @@
    "status": "一部滑走可",
    "snow": 45,
    "snow_diff": 0,
-   "quality": "湿雪",
+   "quality": "乾雪",
    "courses_total": 0,
    "matched": "グランデコスノーリゾート"
   },
@@ -233,7 +233,7 @@
    "status": "一部滑走可",
    "snow": 50,
    "snow_diff": 0,
-   "quality": "新雪",
+   "quality": "人工雪",
    "courses_total": 11,
    "matched": "ハンターマウンテン塩原"
   },
@@ -343,8 +343,8 @@
   },
   "爺ガ岳スキー場": {
    "status": "オープン前",
-   "snow": 30,
-   "snow_diff": 0,
+   "snow": 40,
+   "snow_diff": 10,
    "quality": "人工雪",
    "courses_total": 5,
    "matched": "爺ガ岳スキー場"
@@ -353,7 +353,7 @@
    "status": "一部滑走可",
    "snow": 40,
    "snow_diff": 0,
-   "quality": "新雪",
+   "quality": "乾雪",
    "courses_total": 20,
    "matched": "志賀高原 焼額山スキー場"
   },
@@ -439,9 +439,9 @@
   },
   "八千穂高原スキー場": {
    "status": "一部滑走可",
-   "snow": 30,
-   "snow_diff": 0,
-   "quality": "新雪",
+   "snow": 45,
+   "snow_diff": 15,
+   "quality": "乾雪",
    "courses_total": 8,
    "matched": "八千穂高原スキー場"
   },
@@ -462,18 +462,18 @@
    "matched": "糸魚川シーサイドバレースキー場"
   },
   "奥只見丸山スキー場": {
-   "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "status": "一部滑走可",
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "パウダースノー",
    "courses_total": 4,
    "matched": "奥只見丸山スキー場"
   },
   "かぐらスキー場": {
    "status": "一時運休",
-   "snow": null,
-   "snow_diff": null,
-   "quality": null,
+   "snow": 30,
+   "snow_diff": 30,
+   "quality": "人工雪",
    "courses_total": 32,
    "matched": "かぐらスキー場"
   },
@@ -534,9 +534,9 @@
    "matched": "胎内スキー場"
   },
   "苗場スキー場": {
-   "status": "滑走不可",
-   "snow": 15,
-   "snow_diff": 0,
+   "status": "一部滑走可",
+   "snow": 20,
+   "snow_diff": 5,
    "quality": null,
    "courses_total": 24,
    "matched": "苗場スキー場"
@@ -647,8 +647,8 @@
   },
   "福井和泉スキー場": {
    "status": "滑走不可",
-   "snow": 5,
-   "snow_diff": 0,
+   "snow": 0,
+   "snow_diff": -5,
    "quality": null,
    "courses_total": 6,
    "matched": "福井和泉スキー場"
@@ -681,7 +681,7 @@
    "status": "一部滑走可",
    "snow": 60,
    "snow_diff": 0,
-   "quality": "新雪",
+   "quality": "人工雪",
    "courses_total": 20,
    "matched": "ダイナランド"
   },
@@ -702,7 +702,7 @@
    "matched": "飛騨高山スキー場"
   },
   "ひだ流葉スキー場": {
-   "status": null,
+   "status": "オープン前",
    "snow": null,
    "snow_diff": null,
    "quality": null,
@@ -886,9 +886,9 @@
    "matched": "国設阿寒湖畔スキー場【ウタラ】"
   },
   "スノークルーズオーンズ": {
-   "status": null,
-   "snow": null,
-   "snow_diff": null,
+   "status": "全面滑走可",
+   "snow": 30,
+   "snow_diff": 0,
    "quality": null,
    "courses_total": 8,
    "matched": "SNOW CRUISE ONZE"
